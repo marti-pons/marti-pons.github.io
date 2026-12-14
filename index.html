@@ -6,21 +6,28 @@
 <title>Martí Pons Mir | Data Scientist</title>
 <meta name="description" content="Data Scientist working with machine learning, NLP and LLMs, with a background in statistics and mathematics.">
 <style>
+:root {
+  color-scheme: light dark;
+  --bg:#fff; --text:#000; --text-2:#444; --muted:#5f5f5f; --subtle:#666; --rule:#dcdcd8; --rule-soft:#e6e6e3;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#141414; --text:#ececea; --text-2:#c4c4c0; --muted:#a6a6a2; --subtle:#9a9a96; --rule:#3a3a38; --rule-soft:#2e2e2c; }
+}
 * { box-sizing:border-box; }
-body { margin:0; background:#fff; color:#000; font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+body { margin:0; background:var(--bg); color:var(--text); font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
 main { max-width:640px; margin:0 auto; padding:80px 24px; }
-header { padding-bottom:1.5rem; margin-bottom:1.75rem; border-bottom:1px solid #e6e6e3; }
+header { padding-bottom:1.5rem; margin-bottom:1.75rem; border-bottom:1px solid var(--rule-soft); }
 h1 { font-size:2.2rem; line-height:1.1; letter-spacing:-.01em; margin:0 0 .35rem; }
-h2 { font-size:.75rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:#5f5f5f; margin:2.75rem 0 1.25rem; padding-top:.75rem; border-top:1px solid #dcdcd8; }
+h2 { font-size:.75rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:2.75rem 0 1.25rem; padding-top:.75rem; border-top:1px solid var(--rule); }
 .role { font-size:1.2rem; font-weight:600; margin:0 0 .6rem; }
 p { margin:0 0 1rem; }
-a { color:#000; text-underline-offset:3px; }
+a { color:var(--text); text-underline-offset:3px; }
 a:hover { text-decoration-thickness:2px; }
-.links { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem .6rem; margin:0; padding:0; list-style:none; font-size:.95rem; color:#5f5f5f; }
+.links { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem .6rem; margin:0; padding:0; list-style:none; font-size:.95rem; color:var(--muted); }
 .links li + li::before { content:"·"; margin-right:.6rem; }
 .item { margin:0 0 1.25rem; }
-.item p { margin:.15rem 0 0; color:#444; font-size:1rem; }
-.item small { color:#666; font-size:.85rem; }
+.item p { margin:.15rem 0 0; color:var(--text-2); font-size:1rem; }
+.item small { color:var(--subtle); font-size:.85rem; }
 footer { margin-top:3rem; font-size:.9rem; }
 </style>
 </head>
