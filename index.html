@@ -10,8 +10,15 @@
 body { margin:0; background:#fff; color:#000; font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
 main { max-width:640px; margin:0 auto; padding:80px 24px; }
 h1 { font-size:2.2rem; line-height:1.15; margin:0 0 .25rem; }
+h2 { font-size:1.1rem; margin:2.5rem 0 1rem; }
 .role { margin:0 0 2rem; }
 p { margin:0 0 1rem; }
+a { color:#000; text-underline-offset:3px; }
+a:hover { text-decoration-thickness:2px; }
+.links { display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; margin:1.5rem 0 0; padding:0; list-style:none; }
+.item { margin:0 0 1.25rem; }
+.item p { margin:.15rem 0 0; color:#444; font-size:1rem; }
+.item small { color:#666; font-size:.85rem; }
 footer { margin-top:3rem; font-size:.9rem; }
 </style>
 </head>
@@ -21,7 +28,35 @@ footer { margin-top:3rem; font-size:.9rem; }
 <p class="role">Data Scientist</p>
 <p>I work with machine learning, NLP and LLMs, on a foundation of statistics and mathematics.</p>
 <p>I studied Data Science and Engineering at UPC and I am finishing a master's in Computational and Mathematical Engineering.</p>
-<footer>Catalonia &middot; More coming soon</footer>
+<ul class="links">
+  <li><a href="https://www.linkedin.com/in/mart%C3%AD-pons-mir/">LinkedIn</a></li>
+  <li><a href="https://github.com/marti-pons">GitHub</a></li>
+</ul>
+
+<h2>Projects</h2>
+<div class="item">
+  <a href="https://github.com/marti-pons/Leader-Algorithms">Leader Algorithms</a>
+  <p>Bachelor's thesis code: Leader-family clustering with Gower similarity and medoid-based representatives, with experiments on input order, running time and clustering for classification.</p>
+  <small>Python · NumPy · pandas · Numba</small>
+</div>
+<div class="item">
+  <a href="https://marti-pons.github.io/eina-sorteig/">Live draw tool</a> (<a href="https://github.com/marti-pons/eina-sorteig">code</a>)
+  <p>A browser tool for recording live prize draws with animated wheels or slot reels, from a participant list or a range of numbers. Built for a local running race; everything runs locally in the browser.</p>
+  <small>HTML · CSS · JavaScript</small>
+</div>
+<div class="item">
+  <a href="https://github.com/marti-pons/DATATHON">Barcelona Housing Affordability</a>
+  <p>A 2021 team datathon project on rent and household income across Barcelona's neighbourhoods, with an interactive map. A historical prototype.</p>
+  <small>Python · scikit-learn · Leaflet</small>
+</div>
+
+<h2>Publication</h2>
+<div class="item">
+  <a href="https://doi.org/10.1093/eurpub/ckaf098">A model based on artificial intelligence for the prediction, prevention and patient-centred approach for non-communicable diseases related to metabolic syndrome</a>
+  <p><em>European Journal of Public Health</em> · co-author</p>
+</div>
+
+<footer>Catalonia</footer>
 </main>
 </body>
 </html>
